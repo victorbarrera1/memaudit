@@ -1,0 +1,38 @@
+name: Bug report
+description: memaudit flagged a memory wrongly, missed one, or read a file wrong.
+labels: [bug]
+body:
+  - type: dropdown
+    id: source
+    attributes:
+      label: Which assistant
+      options: [ChatGPT, Claude, Gemini, Copilot, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and output
+      description: What you ran and what memaudit printed. Remove anything private first.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: A minimal sample
+      description: >
+        A made-up memory written the same way as the one that was flagged wrongly or missed.
+        Never paste your real memories.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `memaudit --version` and your OS.
