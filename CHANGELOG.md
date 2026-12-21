@@ -8,6 +8,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [0.1.0] - 2026-12-21
 
+## [0.1.0] - 2026-12-21
+
 ### Added
 
 - Readers for memory lists as text, Markdown, JSON and CSV, with the assistant taken from the file name
